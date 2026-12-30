@@ -430,6 +430,16 @@ The result is a `.pcap` file for later analysis (e.g. in Wireshark) and a tcpdum
 </details>
 
 <details>
+  <summary>dig_watch</summary>
+
+* [dig_watch.sh](helpers/dig_watch)
+
+Runs the same `dig` query against up to **four DNS servers** in parallel and shows timestamped response codes side by side in a split terminal view.  
+It prompts for FQDN, record type and servers, and checks that each server replies before starting.
+
+</details>
+
+<details>
   <summary>dns_cutover</summary>
 
 * [dns_cutover.ps1](helpers/dns_cutover)
